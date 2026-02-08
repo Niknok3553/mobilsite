@@ -1,0 +1,302 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/****************** fonts ***************/
+
+@font-face {
+  font-family: "kanit";
+  src:
+    url("fonts/kanit-light-webfont.woff2") format("woff2"),
+    url("fonts/kanit-light-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/*
+.rokkitt-<uniquifier {
+  font-family: "Rokkitt", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+/*
+
+.hind-regular {
+  font-family: "Hind", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/****************** farver ***************/
+
+.color1 {
+  color: black;
+}
+.color2 {
+  color: #834fa3;
+}
+.color3 {
+  color: #0075ac;
+}
+.color4 {
+  color: white;
+}
+.color5 {
+  color: #8a4f99;
+}
+
+/************** index/forside ****************/
+/***** navigation *****/
+nav {
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
+  border-radius: 2rem;
+  padding: 1rem;
+  background: black;
+  box-shadow: 0 0 0 4px #834fa3;
+}
+/****************** text **************/
+h1 {
+  color: white;
+  margin-top: 3rem;
+  margin-bottom: 0.1rem;
+  margin-left: 0.7rem;
+  margin-right: 0.7rem;
+  font-size: 4rem;
+  font-family: "Rokkitt", serif;
+  text-transform: uppercase;
+  text-shadow: #834fa3 4px 4px 10px;
+  text-align: center;
+  letter-spacing: 0.5rem;
+  text-indent: -3px;
+  /************** box ***************/
+  background-image: linear-gradient(#ff4fd8 0px, #b85da1 15px, #985487 35px, #512b68 55px, #48245f 60px, #44275c 70px, #371d64 90px);
+  outline: 4px solid black;
+  padding: 10px;
+  border-radius: 12px;
+}
+p {
+  margin-top: 0.8rem;
+  margin-bottom: 0.8rem;
+  margin-left: 0.5rem;
+  font-family: "Hind", sans-serif;
+  font-size: 1rem;
+  line-height: 1.3rem;
+}
+a {
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
+  color: white;
+  text-decoration: none;
+  font-family: "Hind", sans-serif;
+  line-height: 1.5rem;
+}
+h2 {
+  color: #0075ac;
+  margin-block: 2rem, 1rem;
+  margin-left: 0.5rem;
+  font-family: kanit;
+  font-size: 2rem;
+  margin-top: 1rem;
+}
+h3 {
+  font-family: "hind", sans-serif;
+}
+dl {
+  margin-left: 0.5rem;
+  font-family: "Hind", sans-serif;
+  line-height: 1.5rem;
+}
+
+dt {
+  font-size: 0.9rem;
+  font-weight: 1000;
+  color: #0075ac;
+}
+
+dd {
+  margin-left: 1rem;
+  line-height: 1.3rem;
+  font-size: 0.8rem;
+  margin-bottom: 0.7rem;
+}
+/***************** billeder *****************/
+
+.hund {
+  padding: 1rem;
+}
+.old {
+  padding: 1rem;
+}
+
+/************************ class *******************/
+
+.lavet_af {
+  padding: 8px 16px;
+  border-radius: 12px;
+  background: black;
+
+  /* box */
+  box-shadow: 0 0 0 4px #834fa3;
+
+  /* tekst */
+  color: white;
+}
+
+.min_computer_link {
+  padding: 8px 16px;
+  border-radius: 12px;
+  display: block;
+  background: black;
+  text-indent: 5px;
+
+  /* box */
+  box-shadow: 0 0 0 4px #834fa3;
+
+  /* tekst */
+  color: white;
+}
+
+/******************* background *************/
+
+/****************** footer ****************/
+
+footer {
+  padding: 1.5rem;
+  margin-inline: 1rem;
+  margin-block: 0.5rem;
+  text-indent: 35%;
+  border-radius: 12px;
+}
+
+/*********************** body ****************/
+
+body {
+  margin-top: 20px;
+}
+
+/************************ min computer ***************/
+
+.min_computer {
+  h1 {
+    margin-bottom: 2rem;
+  }
+}
+
+/******************* billeder ******************/
+
+.dummy {
+  padding: 1rem;
+}
+
+/****************** operativesystemer ***********/
+
+/****************** class + egenskaber **********************/
+
+.operativsystemer {
+  h1 {
+    width: 90%;
+    max-width: 75rem;
+    margin: 0 auto;
+    margin-top: 3rem;
+    padding: 0.5rem;
+    box-sizing: border-box;
+    text-align: center;
+    overflow-wrap: break-word;
+  }
+  /****** design *******/
+  nav {
+    margin-bottom: 1rem;
+  }
+
+  /*********** billeder ************/
+  .mac {
+    padding: 1rem;
+  }
+  .windows {
+    padding: 1rem;
+  }
+  .tablet {
+    padding: 1rem;
+  }
+}
+/**************** komponenter ***************/
+/************** class + egenskaber ********/
+.komponenter {
+  h1 {
+    width: 90%;
+    max-width: 75rem;
+    margin: 0 auto;
+    margin-top: 3rem;
+    padding: 0.5rem;
+    box-sizing: border-box;
+    text-align: center;
+    overflow-wrap: break-word;
+  }
+  nav {
+    margin-bottom: 1rem;
+  }
+  h2 {
+    margin-top: 0.8rem;
+  }
+  h3 {
+    margin-left: 0.5rem;
+    margin-top: 1rem;
+  }
+}
+/************* billeder *************/
+.komp1 {
+  padding: 1rem;
+}
+.komp2 {
+  padding: 1rem;
+}
+.komp3 {
+  padding: 1rem;
+}
+.komp4 {
+  padding: 1rem;
+}
+.komp5 {
+  padding: 1rem;
+}
+.komp6 {
+  padding: 1rem;
+}
+
+/************ galleri **********/
+/********** class + egenskaber **********/
+.galleri {
+  h1 {
+    margin-bottom: 1rem;
+  }
+}
+/***************** billeder **************/
+.gal1 {
+  padding: 0.5rem;
+}
+.gal2 {
+  padding: 0.5rem;
+}
+.gal3 {
+  padding: 0.5rem;
+}
+.gal4 {
+  padding: 0.5rem;
+}
+.gal5 {
+  padding: 0.5rem;
+}
+.gal6 {
+  padding: 0.5rem;
+}
